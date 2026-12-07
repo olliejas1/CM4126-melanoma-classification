@@ -7,7 +7,7 @@ This project classifies dermoscopic images as **melanoma (MEL)** or **melanocyti
 ## Contents
 | File | Description |
 |---|---|
-| `FINAL_CM4126__OJ__2306032.ipynb` | The full report and code: paper review, data exploration, baseline CNN, transfer learning and improvements, Grad-CAM, comparison with the paper, and conclusion. All outputs are included. |
+| `CM4126__OJ_2306032.ipynb` | The full report and code: paper review, data exploration, baseline CNN, transfer learning and improvements, Grad-CAM, comparison with the paper, and conclusion. All outputs are included. |
 
 ## Summary of results (test set, 1,806 images)
 | Model | AUROC (95% CI) | Sensitivity | Specificity |
